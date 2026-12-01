@@ -31,7 +31,7 @@ button {
 
 input, textarea {
   width: 100%;
- background-color: #242424;
+  background-color: #242424;
   color: #fff;
   outline: none;
   border: 3px solid #c0c4cc;
@@ -39,19 +39,31 @@ input, textarea {
   border-left: none;
   border-right: none;
   height: 40px;
+  transition: all 300ms ease;
 }
 
 textarea {
   resize: vertical;
   height: 100px;
-  margin-top: 6px;
+  margin-top: 8px;
 }
 
 label {
   font-size: 14px;
-  font-weight: 100%;
-  margin-top: 6px;
+  font-weight: bold;
+  }
+
+.form__item {
+  margin-top: 12px;
+
 }
+
+
+.input:hover,
+.input:focus {
+  border-color: blueviolet;
+}
+
 
 .container {
   padding: 50px 0;
@@ -263,27 +275,27 @@ MODAL
 */  
 
 .modal {
-position: absolute;
-top: 50%;
-left: 50%;
-transform: translate(-50%, -50%);
-width: 90%;
-max-width: 1100px;
-height: 700px;
-box-shadow: 0 20px 80px 0 rgb(0, 0, 0, 0.55);
-border-radius: 20px;
-overflow: hidden;
-display: flex;
+ position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 90%;
+  max-width: 1100px;
+  height: 700px;
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
 max-height: 90vh;
 }
 
 .modal__half {
   width: 50%;
   padding: 40px 72px;
-   display: flex;
+  display: flex;
   flex-direction: column;
   justify-content: center;
-}
+  position: relative;
+  }
 
 .modal__about {
   background-color: rgb(245, 245, 245);
@@ -335,22 +347,21 @@ max-height: 90vh;
 
 .modal__sub-title {
   margin: 12px 0 24px 0;
- font-size: 14px;
- }
+  font-size: 14px;
+}
 
 .modal__para {
-  margin-bottom: 24px;
+  margin-bottom: 12px;
   line-height: 1.75;
 }
 
 .form__item {
   margin-bottom: 20px;
-  margin-top: 8px;
 }
 
 .form__submit {
-  background-color: blueviolet;
-  border: 2px solid blueviolet;
+  background-color: #f06449;
+  border: 2px solid #f06449;
   color: white;
   font-weight: 700;
   width: 100%;
@@ -366,17 +377,16 @@ max-height: 90vh;
 }
 
 .form__submit:active {
-  border-color: blueviolet;
-  color: blueviolet;
+  border-color: #f06449;
+  color: #f06449;
 }
 
-.modal__title--contact {
-    margin-bottom: 16px; /* Adjust this value to increase or decrease the space */
+.modal__overlay--loading {
+  background-color: blue;
+  position: absolute;
+  top: 0;
+  left: 0;
 }
-
-.modal__sub-title--contact {
-    margin-top: 10px; /* Optional: Adjust for additional spacing if needed */
-   }
 
 
 /* 
