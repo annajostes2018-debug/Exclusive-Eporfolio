@@ -93,22 +93,22 @@
           <div class="modal__languages">
             <figure class="modal__language">
                 <img class="modal__language--img"
-                    src="https://cdn.iconscout.com/icon/free/png-256/javascript-1-225993.png">
+                    src="./Assets/assets/JSLOGO.png">
                     <span class="language__name">JavaScript</span>
             </figure>
             <figure class="modal__language">
                 <img class="modal__language--img"
-                    src="https://chatgpt.com/backend-api/estuary/public_content/enc/eyJpZCI6Im1fNmIwNjMxZTVjODA0ODE5MWE0YTc5NzFkYjFlMmY0Mzg6ZmlsZV8wMDAwMDAwMGY4MWM4MjEyYjFlOWNhMmRhNjQ1NWY0YSIsImdpem1vX2lkIjpudWxsLCJ3aWQiOm51bGwsIm9pZCI6bnVsbCwic2lkIjpudWxsLCJjcyI6bnVsbCwiZm4iOm51bGwsImNkIjpudWxsLCJ0cyI6IjIwNzgyIiwicCI6InB5aSIsImNpZCI6IjEiLCJzaWciOiIyY2U3NTRmMGFkN2IzNjJmZTY1ODcwMmU0NDkwYzViZDJhM2MxYWY5ZjEzYWE2OTAyOTRjYjNiYzBiOWYxMDAzIiwidiI6IjAiLCJjZG4iOm51bGwsImNwIjpudWxsLCJtYSI6bnVsbH0=">
+                    src="./Assets/assets/HTMLLOG.png">
                     <span class="language__name">HTML</span>
             </figure>
             <figure class="modal__language">
                 <img class="modal__language--img"
-                    src="https://cdn.iconscout.com/icon/free/png-256/css-131-722685.png">
+                    src="./Assets/assets/csslogo.png">
                     <span class="language__name">CSS</span>
               </figure>
             <figure class="modal__language">
                 <img class="modal__language--img"
-                    src="https://cdn.iconscout.com/icon/free/png-256/react-3-1175109.png">
+                    src="./Assets/assets/Reactlogo.png">
                     <span class="language__name">React</span>
              </figure>
         </div>
@@ -133,12 +133,19 @@
         <label class="form__item--label">Message</label>
         <textarea class="input" name="message" required></textarea>
     </div>
-    <button id="contact__submit" class="form__submit" type="submit">Sent it my Way!</button>
+    <button id="contact__submit" class="form__submit" type="submit">
+        Sent it my Way!
+    </button>
 </form>
 <div class="modal__overlay modal__overlay--loading">
-    <i class="fas fa-spinner"></i>
+  <i class="fas fa-spinner"></i>
 </div>
-            </div>
+<div class="modal__overlay modal__overlay--success">
+  Thanks for the message! I look forward to speaking to you soon.
+</div>
+   </div>
+   <i class="fas fa-times modal__exit click"></i>
+   </div>
         </form>
        </div>
       </div>
