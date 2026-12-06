@@ -39,7 +39,7 @@
                     link__hover-effect--black
                     ">Projects</a>
                      </li>
-                     <li class="nav__link">
+                     <li class="nav__link" onclick="toggleModal()">
                     <a href="#" class="
                     nav__link--anchor
                     link__hover-effect
@@ -63,7 +63,7 @@
                     <p class="header__para">
                 I'm a <b class="blueviolet">Frontend Software Engineer</b> with a passion for creating engaging and efficient web experiences.
                     <br>
-                    Here's a bit more <b class="blueviolet">about me</b>.
+                    Here's a bit more <b class="blueviolet click" onclick="toggleModal()">about me</b>.
                   </p>
 
                 <div class="social__list">
@@ -79,7 +79,7 @@
                 </div>
              </div>
         </header>
-        <button class="mail__btn click">
+        <button class="mail__btn click" onclick="toggleModal()">
          <i class="fa-regular fa-envelope"></i>
         </button>
         <a href="#projects" class="scroll">
@@ -94,11 +94,11 @@
         <p class="modal__para">
            I'm a <b class="blueviolet">Software Engineer</b>
             creating user-friendly, visually appealing websites
-               and applications.
+               and applications. who thrives embracing new challenges.
             <br>
             I enjoy <b class="blueviolet">solving complex challenges</b> into practical
             solutions through creative thinking, <b class="blueviolet">attention
-            to detail</b> and clean efficient code.
+            to detail</b> and clean efficient code. Driven by curiosity, creativity.
         </p>
           <div class="modal__languages">
             <figure class="modal__language">
@@ -124,7 +124,8 @@
         </div>
     </div>
     <div class="modal__half modal__contact">
-        <h3 class="modal__title modal__title--contact">
+        <i class="fas fa-times modal__exit click" onclick="toggleModal()"></i>
+         <h3 class="modal__title modal__title--contact">
              Let's have a chat!
         </h3>
        <h3 class="modal__sub-titl moda__sub-title--contact">

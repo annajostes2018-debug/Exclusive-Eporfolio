@@ -1,6 +1,4 @@
-// template_duhfo48
-// service_czk8t3l
-// M8ip9_26ri57RHnDt
+
 
 function contact(event) {
   event.preventDefault();
@@ -26,6 +24,14 @@ function contact(event) {
     });
 }
 
+let isModalOpen = false;
 function toggleModal() {
-    // toggle modal
+  if (isModalOpen) {
+    isModalOpen = false;
+    return document.body.classList.remove("modal--open");
+  }
+ isModalOpen = true;
+ document.body.classList += " modal--open";
 }
+
+
